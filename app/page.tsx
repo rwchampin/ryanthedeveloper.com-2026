@@ -8,17 +8,17 @@ export default function Home() {
   const debugMode = useDebugMode();
   return (
     <>
-    <CoreCanvas>
-      <LandingScene />
-    </CoreCanvas>
-     <Leva
-                        titleBar={{
-                            title: 'Ryan The Developer',
-                        }}
-                        collapsed={true}
-                        hidden={!debugMode}
-                    />
-                 
-                    </>
+      <CoreCanvas>
+        <LandingScene />
+      </CoreCanvas>
+      <Leva
+        titleBar={{
+          title: 'Ryan The Developer',
+        }}
+        collapsed={true}
+        hidden={!debugMode}
+      />
+
+    </>
   );
 }

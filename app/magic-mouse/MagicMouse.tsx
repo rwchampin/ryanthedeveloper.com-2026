@@ -5,8 +5,8 @@ import { Canvas, useFrame } from '@react-three/fiber';
 import { Sphere } from '@react-three/drei';
 import * as THREE from 'three';
 import { GlowingSphere } from './followers/GlowingSphere';
-import { ParticleTrail } from './followers/ParticleTrail';
-import { ParticleSwarm } from './followers/particle-swarm/ParticleSwarm';
+// import { ParticleTrail } from './followers/ParticleTrail';
+// import { ParticleSwarm } from './followers/particle-swarm/ParticleSwarm';
 import { useControls } from 'leva';
 
 export default function MagicMouse() {
@@ -14,8 +14,8 @@ export default function MagicMouse() {
   const mousePos = useRef({ x: 0, y: 0 });
   
   const swarmControls = useControls("Swarm", {
-    radius: {  value: 0.025, min: 0.01, max: 0.1, step: 0.005 },
-    count: { value: 124, min: 10, max: 500, step: 1 },
+    radius: {  value: 0.25, min: 0.01, max: 10, step: 0.005 },
+    count: { value: 500, min: 10, max: 500, step: 1 },
   });
 
   useEffect(() => {
@@ -44,12 +44,12 @@ export default function MagicMouse() {
   return (
     <group
      ref={sphereRef}
-        position-z={1}
+        // position-z={1}
      castShadow
      receiveShadow 
     >
         <GlowingSphere color="#f2f3f3" intensity={1.5} sphereSize={0.025} />
-        <ParticleSwarm radius={swarmControls.radius} count={swarmControls.count} />
+        {/* <ParticleSwarm radius={swarmControls.radius} size={swarmControls.count} /> */}
     </group>
   );
 }
