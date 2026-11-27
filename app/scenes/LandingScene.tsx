@@ -39,7 +39,7 @@ export const LandingScene = () => {
         color={ambientControls.color}
       />
         }
-       {
+       {/* {
         spotControls.show &&
         <SpotLight
          intensity={spotControls.intensity}
@@ -48,7 +48,7 @@ export const LandingScene = () => {
             angle={spotControls.angle}
              penumbra={spotControls.penumbra} 
             castShadow />
-        }
+        } */}
       <SolidLogo  />
         {/* <ParticleSwarm /> */}
       {/* <AccumulativeShadows receiveShadow temporal frames={100} opacity={0.8} alphaTest={0.9} scale={12} position={[0, -0.5, 0]}>
