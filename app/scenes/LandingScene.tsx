@@ -3,7 +3,7 @@ import { AccumulativeShadows, RandomizedLight, OrbitControls, Environment, useGL
 // import { EffectComposer, Bloom, HueSaturation, BrightnessContrast, TiltShift2, WaterEffect, ToneMapping } from '@react-three/postprocessing'
 // import { MagicLogo } from '../magic-logo/MagicLogo';
 import { useControls, folder } from 'leva';
-// import { SandFloor } from '../sand/SandFloor';
+import { SandFloor } from '../sand/SandFloor';
 import { SolidLogo } from '../magic-logo/SolidLogo';
 // import ParticleSwarm from './ParticleSwarm';
 
@@ -29,8 +29,8 @@ export const LandingScene = () => {
 
   return (
     <>
-    <color attach="background" args={['#353131']} />
-      {/* <fog attach="fog" args={['#353535', 5, 20]} /> */}
+    <color attach="background" args={['#121111']} />
+      <fog attach="fog" args={['#353535', 5, 20]} />
       {/* <SandFloor /> */}
 
       {ambientControls.show &&
