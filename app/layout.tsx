@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { CoreFooter } from "./core/CoreFooter";
+import { CoreNavigation } from "./core/CoreNavigation";
+import { GoogleAnalytics } from '@next/third-parties/google'
+
 import "./globals.css";
 
 
@@ -29,7 +33,11 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
+        <CoreNavigation />
         {children}
+        {/* <CoreFooter /> */}
+        <GoogleAnalytics gaId="G-ZMKLTV0RHT" />
+
       </body>
     </html>
   );
